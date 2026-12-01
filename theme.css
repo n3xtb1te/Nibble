@@ -3,10 +3,10 @@
    ========================================================================== */
 
 body {
-   /*Accent */
-   --accent-h: 97;
-   --accent-s: 42%;
-   --accent-l: 53%;
+  /* Accent */
+  --accent-h: 85;
+  --accent-s: 50%;
+  --accent-l: 45%;
 
   /* Fonts */
   --font-interface-theme: "Monaspace Neon NF", "JetBrains Mono", monospace;
@@ -33,7 +33,7 @@ body {
   /* Headings */
   --h1-color: #ff9191;
   --h2-color: #ffb75f;
-  --h3-color: #7fba6b;
+  --h3-color: #70b558;
   --h4-color: #2a9d8f;
   --h5-color: #5f8aee;
   --h6-color: #a25fac;
@@ -41,19 +41,47 @@ body {
   /* Emphasis */
   --bold-color:   #9ebcf4;
   --italic-color: #f29254;
+  --nb-bold-italic-color: #e484c4;
 
   /* Code block */
   --code-background: #212529;
-
-  /* Callouts */
-  /*--callout-bug:;*/
+  --code-comment: #8a939d;
 
   /* Horizontal line */
-  --hr-color: #495057;
+  --hr-color: #8a939d;
+
+  /* Tables */
+  --table-border-color: var(--hr-color);
+
+  /* Interactive */
+  --interactive-normal: #3e4150;
+  --interactive-hover:  #484b5c;
+
+  /* Form fields */
+  --background-modifier-form-field: var(--background-secondary);
+
+  /* Borders */
+  --background-modifier-border:       #464a5a;
+  --background-modifier-border-hover: #5a5e70;
+  --background-modifier-border-focus: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+
+  /* Hover in lists */
+  --background-modifier-hover:        rgba(255, 255, 255, 0.06);
+  --background-modifier-active-hover: rgba(255, 255, 255, 0.10);
+}
+
+/* Bold italic text */
+.theme-dark :is(em strong, strong em, .cm-strong.cm-em) {
+  color: var(--nb-bold-italic-color);
 }
 
 /* External link */
-.external-link {
+.theme-dark .external-link {
   background-image: none;
   padding-right: 0;
+}
+
+/* Tables */
+.markdown-rendered table {
+  width: 100%;
 }
