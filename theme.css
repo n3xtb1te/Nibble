@@ -57,8 +57,3 @@ body {
   background-image: none;
   padding-right: 0;
 }
-
-/* Status bar */
-.status-bar {
-  display: none;
-}
